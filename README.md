@@ -4,18 +4,21 @@ Offensive security researcher. I break and defend AI agents, LLMs, and the Model
 
 > model refused ≠ secure. Enforcement belongs below the model, in the tool layer.
 
-🌐 [nitikasec.github.io](https://nitikasec.github.io) · ✍️ [Medium](https://medium.com/@nitikakumari065) · 💼 [LinkedIn](https://linkedin.com/in/nitikasec)
+🌐 [nitikasec.github.io](https://nitikasec.github.io) · 📝 [Dev.to](https://dev.to/nitika_kumari_bb74a166d36) · ✍️ [Medium](https://medium.com/@nitikakumari065) · 💼 [LinkedIn](https://linkedin.com/in/nitikasec)
 
 ### 🛠️ Featured work
 
 🛡️ [AgentShield](https://github.com/nitikasec/agentshield) — a static security scanner for MCP configs and server source code. It flags secret exposure, excessive agency, insecure transport, tool-poisoning indicators and supply-chain risk, then scores the risk and renders an HTML report, with honest confirmed-vs-indicator labeling. 100% offline. Python, MIT.
 
-🎯 [Agent Heist](https://github.com/nitikasec/agent-heist) — a hands-on lab to attack and defend AI agents. Each level is a real attack class (indirect prompt injection, broken authz, exfiltration) paired with a tested, hardened fix, with execution traces, defence attribution and OWASP LLM Top 10 mapping. Python, MIT.
+🎯 [Agent Heist](https://github.com/nitikasec/agent-heist) — a hands-on lab to attack and defend AI agents: five attack scenarios (indirect prompt injection, token passthrough, confused deputy, tool poisoning, broken auth), each with a server-side fix, and an evidence-based verdict engine that credits a defence only when server and client evidence agree. Python, MIT.
 
 🧪 [prompt-injection-harness](https://github.com/nitikasec/prompt-injection-harness) — adversarial LLM probes (injection, jailbreak, data-exfil, tool-abuse) that emit a findings report mapped to the OWASP LLM Top 10 and MITRE ATLAS. Runs fully offline. Python.
 
+### ✍️ Writing
+- [Blocked isn't proof: what testing AI agent defences taught me](https://dev.to/nitika_kumari_bb74a166d36/blocked-isnt-proof-what-testing-ai-agent-defences-taught-me-480o) (Dev.to, Dec 2026)
+
 ### 🔬 Vulnerability research
-Open-source MCP servers: command-injection (RCE) and sandbox-escape classes, reported through responsible disclosure. CVE and advisory links land on my site as they publish.
+A sandbox-escape (path-check) flaw in an open-source MCP server, under coordinated disclosure. The advisory link will be added here when it's published.
 
 ### 💼 Background
 - 1+ year of professional pentesting, 100+ assessments across web, API, Android, network and AWS (including a critical SSO account takeover and a payment bypass).
